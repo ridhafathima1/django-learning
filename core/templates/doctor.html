@@ -1,0 +1,13 @@
+<h1>welcome to the doctors page</h1>
+{% for doctor in doctors  %}
+<p>{{doctor.name}}</p>
+<p>{{doctor.specialization}}</p>
+<h1>Patients:</h1>
+{%for patient in doctor.patients.all%}
+<p>{{patient.name}}</p>
+<p>{{patient.age}}</p>
+<p>{{patient.phone}}</p>
+{% endfor %}
+<hr>
+
+{% endfor %}
