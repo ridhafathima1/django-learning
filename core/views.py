@@ -27,5 +27,12 @@ def login(request):
             login(request,user)
             request.session['username']=username
             return redirect('dashboard')
-        return render(request,'login.html')
-    
+    return render(request,'login.html')
+@login_required
+def dashboard(request):
+    username=request.session.get('usernaame')
+    return render(request,'dashboard.html',{'username':username})
+def logout(request):
+    logout(request)
+    request.session.flush()
+    return redirect('home')
