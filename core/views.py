@@ -29,9 +29,15 @@ def user_login(request):
         )
         if user is not None:
             login(request,user)
+            request.session['username']=username
             return redirect('dashbord')
     return render(request,'login.html')
 @login_required
 def dashboard(request):
-    username=request.session['username']=username
+    username=request.session.get('username')
     return render(request,dashboard.html,{'username':username})
+def user_logout(request):
+    logout(request)
+    request.session.flush()
+    return redirect('home')
+
