@@ -1,16 +1,12 @@
-
 <!DOCTYPE html>
 <html>
     <head>
-        <title></title>
+        <title>hospital management</title>
     </head>
-    <body>
-    {% for marks in mark %}
-        {% if marks >= 50 %}
-            <h1>{{marks}}-passed</h1>
-        {% else %}
-            <h1>{{marks}}-failed</h1>
-        {% endif %}
-    {% endfor %}
-    </body>
+     <body>
+    <h1>welcome to the hospital</h1>
+    <a href="{%url 'doctors'%}">DOCTORS</a>
+    <a href="{%url 'patients'%}">PATIENTS</a>
+    <footer>@copyright 2026</footer>
+</body>
 </html>
