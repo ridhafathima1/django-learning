@@ -5,9 +5,10 @@
         <title></title>
     </head>
     <body>
-        {% for ridh in ridha%}
-        <h1>{{ridh}}</h1>
-        {% endfor%}
-        <h1></h1>
+     {% if age >= 18 %}
+     <h1>the person is adult</h1>
+     {%else%}
+     <h1>the person is child</h1>
+     {%endif%}
     </body>
 </html>
