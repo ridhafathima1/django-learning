@@ -5,10 +5,12 @@
         <title></title>
     </head>
     <body>
-     {% if age >= 18 %}
-     <h1>the person is adult</h1>
-     {%else%}
-     <h1>the person is child</h1>
-     {%endif%}
+    {% for marks in mark %}
+        {% if marks >= 50 %}
+            <h1>{{marks}}-passed</h1>
+        {% else %}
+            <h1>{{marks}}-failed</h1>
+        {% endif %}
+    {% endfor %}
     </body>
 </html>
