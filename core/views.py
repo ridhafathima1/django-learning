@@ -13,3 +13,8 @@ def register_patient(request):
 def doctor(request):
     doctor=Doctor.objects.all()
     return render(request,'doctors.html',{'doctor':doctor})
+def doctor_patient(request,id):
+    doctor=get_object_or_404(Doctor,id=id)
+    patients=doctor.patients.all()
+    return render(request,'patients.html',{'doctor':doctor, ''
+    'patients':patients})
