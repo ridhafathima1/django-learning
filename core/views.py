@@ -7,7 +7,7 @@ def doctors(request):
         'raniya',
         'rayan'
     ]
-    return render(request,'doctirs.html',{'doctors':listof_doctors})
+    return render(request,'doctors.html',{'doctors':listof_doctors})
 def patients(request):
     listof_patients=[
         'shamila',
