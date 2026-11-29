@@ -1,6 +1,3 @@
-from django.shortcuts import render
-def home (request):
-    return render(request,'core/home.html')
-def about(request):
-    return render(request,'core/about.html')
-
+from django.http import HttpResponse
+def home(request,id):
+    return HttpResponse(f"student id:{id}")
