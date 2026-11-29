@@ -1,16 +1,5 @@
-from django.shortcuts import render
-def home(request):
-    return render(request,'home.html')
-def doctors(request):
-    listof_doctors=[
-        'ridha',
-        'raniya',
-        'rayan'
-    ]
-    return render(request,'doctors.html',{'doctors':listof_doctors})
-def patients(request):
-    listof_patients=[
-        'shamila',
-        'saidalavi'
-    ]
-    return render(request,'patients.html',{'patients':listof_patients})
+from django.shortcuts import render,redirect
+from django.contrib.auth import login,logout,authenticate
+from django.contrib.auth.models import User
+from django.contrib.auth.decorators import login_required
+def home(re)
