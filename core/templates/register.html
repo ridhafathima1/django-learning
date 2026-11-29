@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>this is the registerpage</title>
+    </head>
+    <body>
+        <h1>welcome to register page</h1>
+        <form method="POST">
+            {%csrf_token%}
+            <label>username</label>
+            <input type="text">
+            <label>
+                email
+            </label>
+            <input type="email" required>
+            <label>password</label>
+            <input type="password">
+            <label>confirmation password</label>
+            <input type="password">
+        </form>
+    </body>
+</html>
