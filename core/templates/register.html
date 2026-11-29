@@ -1,1 +1,23 @@
-\
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>register</title>
+    </head>
+    <body>
+        <h1>welcome to register page</h1>
+        <form method="POST">
+            {%csrf_token%}
+            <label>username</label>
+            <input type="text" name="username" required>
+            <label>email</label>
+            <input type="email" name="email" required>
+            <label>password</label>
+            <input type="password" name="password" required>
+            <label> confirmpassword</label>
+            <input type="password" name="confirmpassword" required>
+            <button type="submit">REGISTER</button>
+        </form>
+        <h1>already haave an account</h1>
+        <a href="{%url 'login' %}">login</a>
+    </body>
+</html>

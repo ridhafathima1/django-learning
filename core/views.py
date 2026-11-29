@@ -15,7 +15,7 @@ def register(request):
                 username=username,
                 password=password,
                 email=email,
-                confirmpassword=confirmpassword
+             
             )
         return redirect('login')
     return render(request,'register.html')
@@ -30,12 +30,12 @@ def user_login(request):
         if user is not None:
             login(request,user)
             request.session['username']=username
-            return redirect('dashbord')
+            return redirect('dashboard')
     return render(request,'login.html')
 @login_required
 def dashboard(request):
     username=request.session.get('username')
-    return render(request,dashboard.html,{'username':username})
+    return render(request,'dashboard.html',{'username':username})
 def user_logout(request):
     logout(request)
     request.session.flush()
