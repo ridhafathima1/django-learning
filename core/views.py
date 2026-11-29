@@ -1,3 +1,3 @@
 from django.http import HttpResponse
-def home(request,id):
+def student(request,id):
     return HttpResponse(f"student id:{id}")
