@@ -1,7 +1,3 @@
-from django.shortcuts import render
-from .models import Doctor
+from django.http import HttpResponse
 def home(request):
-    return render(request,'home.html')
-def doctor(request):
-    doctors=Doctor.objects.all()
-    return render(request,'doctor.html',{'doctors':doctors})
+    return HttpResponse("welcome to http file")
