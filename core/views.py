@@ -9,4 +9,8 @@ def register_patient(request):
             return redirect('home')
     else:
         form=Patientform()
-        
+def doctor(request):
+    doctor=Doctor.objects.all()
+    return render(request,'doctor.html',{'doctor':doctor})
+
+    
