@@ -3,19 +3,20 @@
 <html>
     <head>
         <title> this is the imple routing</title>
-        <link rel="stylesheet" href="{%static 'css/style.css'}">
+        <link rel="stylesheet" href="{%static 'core/css/style.css'%}">
     </head>
     <body>
         <header><
         <h1>this is the home and about oages routing position</h1>
         </header>
        <nav>
-        <a hef="{%url 'home'%}">Home</a>
-        <a href="{%url 'about'}">About</a>
+        <a href="{%url 'home'%}">Home</a>
+        <a href="{%url 'about'%}">About</a>
        </nav>
        <main>
         {%block content%}
         {%endblock%}
     </main>
+    <footer>@copyright 2026</footer>
     </body>
 </html>
