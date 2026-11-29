@@ -7,8 +7,9 @@
     </head>
     <body>
         <h1>welcome{{username}}</h1>
-        <form method="POST" action="{%url 'logout'%}">
-            <button type="submit">LOGOUT</button>
+        <form method="POST" action="{% url 'logout' %}">
+            {%csrf_token%}
+            <button type="submit" >LOGOUT</button>
         </form>
     </body>
 </html>

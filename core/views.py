@@ -8,13 +8,17 @@ def register(request):
     if request.method=='POST':
         username=request.POST.get('username')
         password=request.POST.get('password')
-        User.objects.create_user(
-            username=username,
-            password=password
-        )
+        email=request.POST.get('email')
+        conformation_password=request.POST.get('conformation_password')
+        if password==conformation_password:
+            User.objects.create_user(
+                username=username,
+                password=password,
+                email=email
+            )
         return redirect('login')
     return render(request,'register.html')
-def login(request):
+def user_login(request):
     if request.method=='POST':
         username=request.POST.get('username')
         password=request.POST.get('password')
@@ -32,7 +36,7 @@ def login(request):
 def dashboard(request):
     username=request.session.get('username')
     return render(request,'dashboard.html',{'username':username})
-def logout(request):
+def user_logout(request):
     logout(request)
     request.session.flush()
     return redirect('home')

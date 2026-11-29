@@ -8,15 +8,18 @@
         <form method="POST">
             {%csrf_token%}
             <label>username</label>
-            <input type="text">
+            <input type="text" name="username">
             <label>
                 email
             </label>
-            <input type="email" required>
+            <input type="email" required name="email">
             <label>password</label>
-            <input type="password">
+            <input type="password" name="password">
             <label>confirmation password</label>
-            <input type="password">
+            <input type="password" name="conformation_password">
+            <button type="submit">REGISTER</button>
         </form>
+        <h1>already have an account</h1>
+        <a href="{%url 'login'%}">LOGIN</a>
     </body>
 </html>
